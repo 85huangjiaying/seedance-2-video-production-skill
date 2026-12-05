@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance 2 Video Production"
+  short_description: "Script standardization and prompt packs"
+  default_prompt: "Turn this story into a standardized production script and Seedance 2 prompt pack."
